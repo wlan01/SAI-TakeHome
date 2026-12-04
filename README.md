@@ -4,8 +4,8 @@ A minimal, dependency-free HTTP service written in Go with a `/health` endpoint 
 
 ## Prerequisites
 
-- Docker and Docker Compose (`docker compose version`)
-- `make` and `curl` (optional; standard `docker compose` commands work without `make`)
+- Docker and Docker Compose 
+- `make` and `curl` 
 
 ## Quickstart
 
